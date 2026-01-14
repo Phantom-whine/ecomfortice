@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4VGZJB96X1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-4VGZJB96X1');
+  </script>
+
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Elevate your online presence with cutting-edge digital marketing, custom web development, and mobile app solutions. Our expert team crafts tailored strategies to help your business thrive in the digital landscape. Contact us today to unlock your brand's full potential.">
+  <meta name="keywords"
+    content="Digital marketing company, web development, android app development company, ios app development company, mobile app development, Android, iOS, website design, responsive design, Flutter Developer to hire, developer to hire, user experience, digital solutions">
+  <meta name="author" content="eComfort ICT LTD">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="linear-gradient(90deg,hsl(335, 87%, 51%),hsl(29, 99%, 67%))">
+  <meta name="google-site-verification" content="ICZISwsmDhokBQ6xiI4FaPQ8pSbuo5odKwJ64sj09tA">
+  <link rel="canonical" href="https://eComfortict.com/">
+
+  <!-- Blank favicon -->
+  <link rel="icon"
+    href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQIW2Nk+M9QDwAFgwJ/lvHU1QAAAABJRU5ErkJggg=="
+    type="image/png">
+
+  <!-- Carousel Slider CSS -->
+  <link rel="stylesheet" href="ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.css" crossorigin="anonymous">
+
+  <!-- Social media & Graph tags -->
+  <meta property="og:title" content="eComfort ICT LTD - Forge Your Future with NextGen ICT">
+  <meta property="og:description"
+    content="Transform your operations with eComfort ICT Limited’s cutting-edge software development, IT solutions, and procurement expertise. Our team delivers innovative web and mobile apps, plus advanced e-procurement systems, ensuring scalable, secure, and efficient technology solutions.">
+  <meta property="og:image" content="https://eComfortict.com/app-dev.jpg">
+  <meta property="og:url" content="https://eComfortict.com">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="eComfort ICT LTD - Forge Your Future with NextGen ICT">
+  <meta name="twitter:description"
+    content="Transform your operations with eComfort ICT cutting-edge software development, IT solutions, and procurement expertise. Our team delivers innovative web and mobile apps, plus advanced e-procurement systems, ensuring scalable, secure, and efficient technology solutions.">
+  <meta name="twitter:image" content="https://eComfortict.com/app-dev.jpg">
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Alpine.js (CDN) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.13.3/dist/cdn.min.js"></script>
+
+  <title>eComfort ICT LTD - Forge Your Future with NextGen ICT</title>
+
+  <!-- Custom CSS -->
+  <!-- <link rel="stylesheet" href="assets/css/style.css"> -->
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="css2?family=Poppins:wght@400;500;600&family=Source+Sans+Pro:wght@600;700&display=swap" rel="stylesheet"
+    async>
+
+  <!-- Lottie Player -->
+  <script src="%40lottiefiles/lottie-player%402.0.12/dist/lottie-player.js"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous">
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              orange: '#F97316',     // Primary Brand Color
+              orangeDark: '#EA580C', // Hover State
+              bg: '#050505',         // Deepest Background
+              card: '#0A0A0A',       // Card Background
+              border: '#1F1F1F',     // Subtle Borders
+              soft: '#171717',       // Secondary Backgrounds
+            }
+          },
+          backgroundImage: {
+            'grid-pattern': "linear-gradient(to right, #1f1f1f 1px, transparent 1px), linear-gradient(to bottom, #1f1f1f 1px, transparent 1px)",
+            'radial-glow': "radial-gradient(circle at center, rgba(249, 115, 22, 0.15) 0%, transparent 70%)",
+          },
+          animation: {
+            'float': 'float 6s ease-in-out infinite',
+            'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'spin-slow': 'spin 12s linear infinite',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-20px)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Base Styles */
+    body {
+      background-color: #050505;
+      color: #ffffff;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Grid Background Utility */
+    .bg-grid {
+      background-size: 50px 50px;
+      mask-image: linear-gradient(to bottom, transparent, 5%, black, 95%, transparent);
+      -webkit-mask-image: linear-gradient(to bottom, transparent, 5%, black, 95%, transparent);
+    }
+
+    /* Custom Interactive Cursor on Logo */
+    .logo-cursor {
+      cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="%23F97316"><circle cx="12" cy="12" r="8" opacity="0.6"/><circle cx="12" cy="12" r="4" fill="white"/></svg>') 12 12, pointer;
+    }
+
+    /* Glassmorphism Utilities */
+    .glass-panel {
+      background: rgba(15, 15, 15, 0.7);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    /* Smooth Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #050505;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #333;
+      border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #F97316;
+    }
+
+    /* Selection Color */
+    ::selection {
+      background: #F97316;
+      color: white;
+    }
+  </style>
+</head>
+
+<body id="top" class="antialiased overflow-x-hidden relative selection:bg-brand-orange selection:text-zinc-900"
+  x-data="{modalOpen: false}">
+
+  <!-- =========================================
+         NAVBAR
+    ========================================== -->
+  <nav x-data="{ mobileOpen: false, scrolled: false }" @scroll.window="scrolled = (window.pageYOffset > 20)"
+    :class="scrolled ? 'bg-brand-bg/90 backdrop-blur-md border-white/10' : 'bg-transparent border-transparent'"
+    class="fixed w-full z-50 top-0 border-b transition-all duration-300">
+
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="index.html" class="group relative flex items-center gap-2">
+        <div
+          class="w-8 h-8 bg-gradient-to-br from-brand-orange to-red-600 rounded-lg flex items-center justify-center transform group-hover:rotate-12 transition-transform duration-300">
+          <span class="text-white font-bold text-lg">e</span>
+        </div>
+        <span class="text-xl font-bold tracking-tight text-white group-hover:text-gray-200 transition-colors">
+          ecomfortict<span class="text-brand-orange">.</span>
+        </span>
+      </a>
+
+      <div class="hidden md:flex items-center space-x-8 text-sm text-gray-400 font-medium">
+        <a href="about.html" class="hover:text-white transition-colors duration-300">About</a>
+        <a href="services.html" class="hover:text-white transition-colors duration-300">Services</a>
+        <a href="tech-stack.html" class="hover:text-white transition-colors duration-300">Tech Stack</a>
+        <a href="products.html" class="hover:text-white transition-colors duration-300">Products</a>
+        <a href="contact-us.html" class="hover:text-white transition-colors duration-300">Contact Us</a>
+      </div>
+
+      <div class="hidden md:flex items-center">
+        <button type="button" @click="modalOpen = true"
+          class="group relative inline-flex items-center justify-center px-6 py-2.5 rounded-full border border-white/10 text-xs font-semibold text-white transition-all bg-white/5 hover:border-orange-500/40 outline-none">
+          <div
+            class="absolute inset-0 rounded-full bg-orange-500/10 scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-500">
+          </div>
+
+          <span class="relative z-10 flex items-center gap-2">
+            Let's Talk
+            <svg class="w-3.5 h-3.5 transform group-hover:translate-x-1 transition-transform" fill="none"
+              stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+            </svg>
+          </span>
+        </button>
+      </div>
+
+      <button @click="mobileOpen = !mobileOpen" class="md:hidden text-white focus:outline-none">
+        <svg x-show="!mobileOpen" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+        <svg x-show="mobileOpen" x-cloak class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div x-show="mobileOpen" x-transition:enter="transition ease-out duration-200"
+      x-transition:enter-start="opacity-0 -translate-y-2" x-transition:enter-end="opacity-100 translate-y-0"
+      x-transition:leave="transition ease-in duration-150" x-transition:leave-start="opacity-100 translate-y-0"
+      x-transition:leave-end="opacity-0 -translate-y-2" x-cloak
+      class="md:hidden absolute w-full bg-brand-bg border-b border-white/10 shadow-2xl z-40">
+      <div class="flex flex-col p-6 space-y-4 text-center">
+        <a href="about.html" @click="mobileOpen = false" class="text-gray-300 hover:text-brand-orange py-2">About</a>
+        <a href="services.html" @click="mobileOpen = false" class="text-gray-300 hover:text-brand-orange py-2">Services</a>
+        <a href="tech-stack.html" @click="mobileOpen = false" class="text-gray-300 hover:text-brand-orange py-2">Tech
+          Stack</a>
+        <a href="products.html" @click="mobileOpen = false" class="text-gray-300 hover:text-brand-orange py-2">Products</a>
+        <a href="contact-us.html" @click="mobileOpen = false"
+          class="bg-brand-orange text-white py-3 rounded-full font-bold mt-2">Book A Call</a>
+      </div>
+    </div>
+  </nav>
+
+
+  <main>
+    <article>
+
+      <!-- =========================================
+         HERO SECTION
+    ========================================== -->
+   <header class="relative pt-24 pb-24 md:pt-36 md:pb-32 overflow-hidden flex flex-col items-center justify-center min-h-[90vh]">
+  <!-- Background FX -->
+  <div class="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px] pointer-events-none">
+  </div>
+  <div class="absolute inset-0 bg-gradient-to-b from-transparent via-brand-bg/50 to-brand-bg pointer-events-none">
+  </div>
+
+  <!-- Glowing Orb (Refined: Changed to Emerald/Blue for a welcoming vibe) -->
+  <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-emerald-600/20 rounded-full blur-[100px] pointer-events-none mix-blend-screen animate-pulse-slow">
+  </div>
+
+  <!-- Split Hero Container -->
+  <div class="relative z-10 px-4 max-w-7xl mx-auto w-full grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+
+    <!-- Left Section: Headline & Copy -->
+    <div class="text-left">
+      <!-- Badge -->
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-400 text-[10px] md:text-xs font-bold tracking-widest uppercase mb-8 backdrop-blur-md shadow-[0_0_15px_rgba(16,185,129,0.15)]">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+        Get In Touch
+      </div>
+
+      <!-- Typographically Stunning Headline -->
+      <h1 class="font-sans text-5xl md:text-7xl lg:text-7xl xl:text-8xl tracking-tight leading-[1.05] mb-8 text-white">
+        <!-- Line 1: The Promise -->
+        <span class="block font-medium text-gray-400 text-xl md:text-3xl tracking-normal mb-2 md:mb-4">
+          Let's build your next
+        </span>
+
+        <!-- Line 2: The Core (Big & Bold) -->
+        <span class="block font-extrabold text-transparent bg-clip-text bg-gradient-to-b from-white via-gray-200 to-gray-500 drop-shadow-sm">
+          Big Idea
+        </span>
+
+        <!-- Line 3: The Twist (Serif + Color) -->
+        <span class="block mt-1 md:mt-2">
+          <span class="relative inline-block">
+            <span class="absolute -inset-1 blur-2xl bg-emerald-500/20 rounded-full"></span>
+            <span class="relative font-serif italic font-light text-emerald-400">Together.</span>
+          </span>
+        </span>
+      </h1>
+
+      <!-- Subheadline -->
+      <p class="text-gray-400 text-base md:text-xl mb-10 max-w-lg font-light leading-relaxed">
+        Whether you have a fully formed RFP or just a napkin sketch, our engineering team is ready to help you architect, build, and scale.
+      </p>
+
+      <!-- Trust Indicator -->
+      <div class="flex items-center gap-4 text-xs font-medium text-gray-500">
+        <span class="flex -space-x-2">
+          <img class="w-8 h-8 rounded-full border-2 border-brand-bg" src="https://i.pravatar.cc/100?img=33" alt="Avatar">
+          <img class="w-8 h-8 rounded-full border-2 border-brand-bg" src="https://i.pravatar.cc/100?img=12" alt="Avatar">
+          <img class="w-8 h-8 rounded-full border-2 border-brand-bg" src="https://i.pravatar.cc/100?img=47" alt="Avatar">
+        </span>
+        <span>Average response time: <strong class="text-gray-300">Under 2 hours</strong></span>
+      </div>
+    </div>
+
+    <!-- Right Section: Contact Methods -->
+    <div class="flex flex-col gap-4 w-full max-w-md mx-auto lg:mx-0 lg:ml-auto">
+      
+      <!-- Option 1: Email -->
+      <a href="mailto:hello@yourdomain.com" class="group relative flex items-center gap-6 p-6 bg-white/5 border border-white/10 rounded-2xl backdrop-blur-sm transition-all duration-300 hover:bg-white/10 hover:border-white/30 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,255,255,0.05)] overflow-hidden">
+        <div class="relative z-10 w-12 h-12 flex items-center justify-center bg-gray-800 rounded-full text-white transition-transform group-hover:scale-110 group-hover:bg-white group-hover:text-black">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+          </svg>
+        </div>
+        <div class="relative z-10 flex-1">
+          <h3 class="text-lg font-bold text-white mb-1">Send an Email</h3>
+          <p class="text-sm text-gray-400 font-light">hello@yourdomain.com</p>
+        </div>
+        <svg class="w-5 h-5 text-gray-600 group-hover:text-white transition-colors relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+        </svg>
+      </a>
+
+      <!-- Option 2: WhatsApp -->
+      <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer" class="group relative flex items-center gap-6 p-6 bg-white/5 border border-white/10 rounded-2xl backdrop-blur-sm transition-all duration-300 hover:bg-[#25D366]/10 hover:border-[#25D366]/30 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(37,211,102,0.15)] overflow-hidden">
+        <div class="relative z-10 w-12 h-12 flex items-center justify-center bg-gray-800 rounded-full text-white transition-transform group-hover:scale-110 group-hover:bg-[#25D366]">
+          <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+          </svg>
+        </div>
+        <div class="relative z-10 flex-1">
+          <h3 class="text-lg font-bold text-white mb-1">WhatsApp Chat</h3>
+          <p class="text-sm text-gray-400 font-light">Quick replies & live support</p>
+        </div>
+        <svg class="w-5 h-5 text-gray-600 group-hover:text-[#25D366] transition-colors relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+        </svg>
+      </a>
+
+      <!-- Option 3: Telegram -->
+      <a href="https://t.me/yourusername" target="_blank" rel="noopener noreferrer" class="group relative flex items-center gap-6 p-6 bg-white/5 border border-white/10 rounded-2xl backdrop-blur-sm transition-all duration-300 hover:bg-[#229ED9]/10 hover:border-[#229ED9]/30 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(34,158,217,0.15)] overflow-hidden">
+        <div class="relative z-10 w-12 h-12 flex items-center justify-center bg-gray-800 rounded-full text-white transition-transform group-hover:scale-110 group-hover:bg-[#229ED9]">
+          <svg class="w-6 h-6 mr-0.5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+          </svg>
+        </div>
+        <div class="relative z-10 flex-1">
+          <h3 class="text-lg font-bold text-white mb-1">Telegram Secure</h3>
+          <p class="text-sm text-gray-400 font-light">@yourusername</p>
+        </div>
+        <svg class="w-5 h-5 text-gray-600 group-hover:text-[#229ED9] transition-colors relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+        </svg>
+      </a>
+
+    </div>
+
+  </div>
+</header>
+
+      <!-- modal from section for the form -->
+
+      <div x-show="modalOpen" x-cloak x-transition:enter="transition ease-out duration-300"
+        x-transition:enter-start="opacity-0" x-transition:enter-end="opacity-100"
+        x-transition:leave="transition ease-in duration-200" x-transition:leave-start="opacity-100"
+        x-transition:leave-end="opacity-0"
+        class="fixed inset-0 z-[1000] flex items-center justify-center p-4 bg-black/80 backdrop-blur-xl">
+        <div @click.away="modalOpen = false" x-show="modalOpen"
+          x-transition:enter="transition ease-out duration-300 transform"
+          x-transition:enter-start="opacity-0 scale-95 translate-y-4"
+          x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+          x-transition:leave="transition ease-in duration-200 transform"
+          x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+          x-transition:leave-end="opacity-0 scale-95 translate-y-4"
+          class="relative w-full max-w-md bg-zinc-950 border border-zinc-800 rounded-3xl shadow-[0_20px_50px_rgba(0,0,0,0.5)] overflow-hidden">
+
+          <div id="succes-text" class="hidden flex flex-col items-center justify-center p-12 text-center">
+            <div
+              class="mb-6 flex items-center justify-center w-20 h-20 rounded-full bg-orange-500/10 border border-orange-500/20">
+              <i class="fa-solid fa-check text-4xl text-orange-500"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-2">Message Sent!</h3>
+            <p class="text-zinc-400">We'll get back to you shortly.</p>
+            <button @click="modalOpen = false"
+              class="mt-8 text-zinc-500 hover:text-orange-500 transition-colors font-medium">
+              Dismiss
+            </button>
+          </div>
+
+          <div class="p-8">
+            <div class="flex justify-between items-center mb-10">
+              <div>
+                <h2 class="text-2xl font-bold text-white tracking-tight">Get a <span
+                    class="text-orange-500">Quote</span></h2>
+                <div class="h-1 w-8 bg-orange-500 mt-1 rounded-full"></div>
+              </div>
+              <button @click="modalOpen = false"
+                class="p-2 rounded-full hover:bg-zinc-900 text-zinc-500 hover:text-white transition-all">
+                <i class="fa-solid fa-xmark text-xl"></i>
+              </button>
+            </div>
+
+            <form class="space-y-6">
+              <div class="group">
+                <label
+                  class="block text-xs font-semibold uppercase tracking-widest text-zinc-500 mb-2 group-focus-within:text-orange-500 transition-colors">Full
+                  Name</label>
+                <input type="text" placeholder="e.g. Alex Doe" required
+                  class="w-full bg-zinc-900 border border-zinc-800 text-white rounded-xl px-4 py-3 focus:ring-2 focus:ring-orange-500/50 focus:border-orange-500 outline-none transition-all placeholder:text-zinc-700">
+              </div>
+
+              <div class="group">
+                <label
+                  class="block text-xs font-semibold uppercase tracking-widest text-zinc-500 mb-2 group-focus-within:text-orange-500 transition-colors">Email
+                  Address</label>
+                <input type="email" placeholder="alex@example.com" required
+                  class="w-full bg-zinc-900 border border-zinc-800 text-white rounded-xl px-4 py-3 focus:ring-2 focus:ring-orange-500/50 focus:border-orange-500 outline-none transition-all placeholder:text-zinc-700">
+              </div>
+
+              <div class="group">
+                <label
+                  class="block text-xs font-semibold uppercase tracking-widest text-zinc-500 mb-2 group-focus-within:text-orange-500 transition-colors">Project
+                  Details</label>
+                <textarea rows="3" placeholder="What are you looking for?" required
+                  class="w-full bg-zinc-900 border border-zinc-800 text-white rounded-xl px-4 py-3 focus:ring-2 focus:ring-orange-500/50 focus:border-orange-500 outline-none transition-all placeholder:text-zinc-700 resize-none"></textarea>
+              </div>
+
+              <button type="submit"
+                class="w-full bg-orange-600 hover:bg-orange-500 text-black font-black py-4 px-6 rounded-xl transition-all shadow-[0_10px_20px_rgba(234,88,12,0.2)] active:scale-[0.97] uppercase tracking-widest text-sm">
+                Send Request
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </article>
+
+
+    <!-- =========================================
+         TESTIMONIALS SECTION
+    ========================================== -->
+    <section class="py-24 bg-brand-bg relative">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+          <span
+            class="px-3 py-1 border border-white/10 rounded-full text-xs text-gray-400 uppercase bg-brand-card">Testimonials</span>
+          <h2 class="text-4xl font-bold mt-4">Trusted By Businesses Like Yours</h2>
+        </div>
+
+        <!-- Featured Testimonial -->
+        <div class="grid md:grid-cols-2 gap-12 items-center mb-20">
+          <div
+            class="relative rounded-2xl overflow-hidden aspect-square md:aspect-auto md:h-[500px] border border-white/5 group">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=1000"
+              alt="Client"
+              class="w-full h-full object-cover filter grayscale group-hover:grayscale-0 transition duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+            <div class="absolute bottom-6 left-6">
+              <p class="text-white font-bold text-lg">Zidane Muharto</p>
+              <p class="text-brand-orange text-sm">CTO @ Zapfast</p>
+            </div>
+          </div>
+          <div>
+            <div class="flex items-center gap-2 mb-6 text-brand-orange">
+              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+              </svg>
+              <span class="font-bold text-white text-xl">Zapfast</span>
+            </div>
+            <h3 class="text-3xl md:text-4xl font-medium leading-snug mb-8 text-gray-200">
+              "ecomfortict's fusion of AI and innovation set our project apart. Their solutions are second to none,
+              delivering <span class="text-white border-b-2 border-brand-orange">measurable results</span> instantly."
+            </h3>
+
+            <div class="grid grid-cols-2 gap-8 border-t border-white/10 pt-8">
+              <div>
+                <span class="text-3xl font-bold text-white">73%</span>
+                <p class="text-sm text-gray-500 mt-1">Increase in Sales</p>
+              </div>
+              <div>
+                <span class="text-3xl font-bold text-white">5X</span>
+                <p class="text-sm text-gray-500 mt-1">Faster Processing</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         FAQ SECTION (Added Back)
+    ========================================== -->
+    <section id="faq" class="py-24 bg-brand-bg relative" x-data="{ activeAccordion: null }">
+      <div class="max-w-3xl mx-auto px-6">
+        <div class="text-center mb-16">
+          <span
+            class="px-3 py-1 border border-white/10 rounded-full text-xs text-gray-400 uppercase bg-brand-card">FAQ</span>
+          <h2 class="text-3xl font-bold mt-4 text-white">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="space-y-4">
+          <!-- Q1 -->
+          <div
+            class="border border-white/5 rounded-xl bg-brand-card overflow-hidden transition-all duration-300 hover:border-white/10">
+            <button @click="activeAccordion === 1 ? activeAccordion = null : activeAccordion = 1"
+              class="w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none">
+              <span class="font-medium text-lg text-gray-200 group-hover:text-white transition">What makes ecomfortict
+                different from other agencies?</span>
+              <div
+                class="w-8 h-8 rounded-full border border-white/10 flex items-center justify-center transition-transform duration-300"
+                :class="activeAccordion === 1 ? 'rotate-180 bg-brand-orange text-white border-brand-orange' : 'text-gray-500'">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                </svg>
+              </div>
+            </button>
+            <div x-show="activeAccordion === 1" x-collapse x-cloak
+              class="px-6 pb-6 text-gray-400 text-sm leading-relaxed border-t border-white/5 pt-4">
+              We blend creative design with advanced AI automation and solid software engineering. Unlike traditional
+              agencies that focus on one aspect, we provide a holistic approach to build robust digital ecosystems that
+              are scalable and efficient.
+            </div>
+          </div>
+
+          <!-- Q2 -->
+          <div
+            class="border border-white/5 rounded-xl bg-brand-card overflow-hidden transition-all duration-300 hover:border-white/10">
+            <button @click="activeAccordion === 2 ? activeAccordion = null : activeAccordion = 2"
+              class="w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none">
+              <span class="font-medium text-lg text-gray-200">How does AI enhance the services provided?</span>
+              <div
+                class="w-8 h-8 rounded-full border border-white/10 flex items-center justify-center transition-transform duration-300"
+                :class="activeAccordion === 2 ? 'rotate-180 bg-brand-orange text-white border-brand-orange' : 'text-gray-500'">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                </svg>
+              </div>
+            </button>
+            <div x-show="activeAccordion === 2" x-collapse x-cloak
+              class="px-6 pb-6 text-gray-400 text-sm leading-relaxed border-t border-white/5 pt-4">
+              AI allows us to automate repetitive tasks, analyze massive datasets for actionable insights, and
+              personalize user experiences at scale. Whether it's predictive algorithms for marketing or chatbots for
+              support, AI is at the core of our optimization strategy.
+            </div>
+          </div>
+
+          <!-- Q3 -->
+          <div
+            class="border border-white/5 rounded-xl bg-brand-card overflow-hidden transition-all duration-300 hover:border-white/10">
+            <button @click="activeAccordion === 3 ? activeAccordion = null : activeAccordion = 3"
+              class="w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none">
+              <span class="font-medium text-lg text-gray-200">Do you offer customized solutions?</span>
+              <div
+                class="w-8 h-8 rounded-full border border-white/10 flex items-center justify-center transition-transform duration-300"
+                :class="activeAccordion === 3 ? 'rotate-180 bg-brand-orange text-white border-brand-orange' : 'text-gray-500'">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                </svg>
+              </div>
+            </button>
+            <div x-show="activeAccordion === 3" x-collapse x-cloak
+              class="px-6 pb-6 text-gray-400 text-sm leading-relaxed border-t border-white/5 pt-4">
+              Absolutely. Every project begins with a deep-dive discovery phase to understand your specific business
+              needs. We don't believe in cookie-cutter templates; we architect solutions tailored to your industry and
+              goals.
+            </div>
+          </div>
+
+          <!-- Q4 -->
+          <div
+            class="border border-white/5 rounded-xl bg-brand-card overflow-hidden transition-all duration-300 hover:border-white/10">
+            <button @click="activeAccordion === 4 ? activeAccordion = null : activeAccordion = 4"
+              class="w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none">
+              <span class="font-medium text-lg text-gray-200">What is your typical project timeline?</span>
+              <div
+                class="w-8 h-8 rounded-full border border-white/10 flex items-center justify-center transition-transform duration-300"
+                :class="activeAccordion === 4 ? 'rotate-180 bg-brand-orange text-white border-brand-orange' : 'text-gray-500'">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                </svg>
+              </div>
+            </button>
+            <div x-show="activeAccordion === 4" x-collapse x-cloak
+              class="px-6 pb-6 text-gray-400 text-sm leading-relaxed border-t border-white/5 pt-4">
+              Timelines vary based on complexity. A standard web development project might take 4-8 weeks, while complex
+              AI integrations or app development can take 3-6 months. We provide detailed roadmaps before kicking off
+              any work.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         FOOTER CTA
+    ========================================== -->
+    <footer id="contact" class="py-24 border-t border-white/5 relative overflow-hidden bg-brand-bg">
+      <div class="absolute inset-0 bg-grid-pattern bg-grid opacity-5 pointer-events-none"></div>
+      <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+        <span class="text-brand-orange font-bold text-xl mb-6 block tracking-tight">ecomfortict</span>
+
+        <h2 class="text-5xl md:text-7xl font-bold tracking-tight mb-8 text-white">
+          Let's Turn Your<br>Dream Into Reality.
+        </h2>
+
+        <p class="text-gray-500 mb-12 max-w-lg mx-auto text-lg">
+          We bring your vision to life with creativity, precision code, and future-proof strategy. Let's make it happen.
+        </p>
+
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <a href="#"
+            class="inline-block bg-brand-orange text-white px-10 py-4 rounded-full font-bold hover:bg-white hover:text-brand-orange transition duration-300 shadow-lg shadow-brand-orange/20">Book
+            A Call ↗</a>
+          <a href="mailto:hello@ecomfortict.com"
+            class="inline-block border border-white/20 text-white px-10 py-4 rounded-full font-bold hover:border-white hover:bg-white/5 transition duration-300">Email
+            Us</a>
+        </div>
+
+        <div class="mt-24 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+          <div class="flex gap-8 text-sm text-gray-400 font-medium">
+            <a href="#mission" class="hover:text-brand-orange transition">Mission</a>
+            <a href="#services" class="hover:text-brand-orange transition">Services</a>
+            <a href="#works" class="hover:text-brand-orange transition">Works</a>
+            <a href="#faq" class="hover:text-brand-orange transition">FAQ</a>
+          </div>
+          <p class="text-xs text-gray-600">© 2024 ecomfortict. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- - #GO TO TOP-->
+
+    <div class="fixed bottom-6 right-6 z-[1000] flex flex-col gap-4 items-center">
+
+      <div class="group relative flex items-center justify-center">
+        <span
+          class="absolute right-full mr-4 px-3 py-1.5 bg-zinc-900 text-white text-[10px] uppercase tracking-[0.2em] font-bold rounded-lg opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 pointer-events-none whitespace-nowrap border border-zinc-800 shadow-xl">
+          Chat on WhatsApp
+          <div
+            class="absolute top-1/2 -right-1 -translate-y-1/2 w-2 h-2 bg-zinc-900 border-t border-r border-zinc-800 rotate-45">
+          </div>
+        </span>
+
+        <a href="https://wa.me/+2348148659472" target="_blank" rel="noopener noreferrer"
+          class="flex items-center justify-center w-14 h-14 bg-zinc-950 border border-zinc-800 rounded-2xl shadow-2xl hover:bg-zinc-900 hover:border-orange-500/50 hover:-translate-y-1.5 transition-all duration-300 active:scale-90 group">
+          <div
+            class="absolute inset-0 rounded-2xl bg-orange-500/5 opacity-0 group-hover:opacity-100 transition-opacity">
+          </div>
+
+          <img src="assets/images/whatsapp.svg" alt="WhatsApp Chat" class="w-7 h-7 relative z-10">
+        </a>
+      </div>
+
+      <div class="group relative flex items-center justify-center">
+        <span
+          class="absolute right-full mr-4 px-3 py-1.5 bg-zinc-900 text-white text-[10px] uppercase tracking-[0.2em] font-bold rounded-lg opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 pointer-events-none whitespace-nowrap border border-zinc-800 shadow-xl">
+          Back to Top
+          <div
+            class="absolute top-1/2 -right-1 -translate-y-1/2 w-2 h-2 bg-zinc-900 border-t border-r border-zinc-800 rotate-45">
+          </div>
+        </span>
+
+        <button @click="window.scrollTo({top: 0, behavior: 'smooth'})"
+          class="flex items-center justify-center w-14 h-14 bg-zinc-950 border border-zinc-800 text-orange-500 rounded-2xl shadow-2xl hover:bg-zinc-900 hover:border-orange-500/50 hover:-translate-y-1.5 transition-all duration-300 active:scale-90 group">
+          <svg class="w-6 h-6 transform group-hover:animate-bounce" fill="none" stroke="currentColor" stroke-width="2.5"
+            viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"></path>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+
+    <script src="assets/js/script.js"></script>
+
+    <!--Script Tags-->
+    <script src="ajax/libs/jquery/3.7.1/jquery.min.js"
+      integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+      crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script src="ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
+      integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw=="
+      crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script type="module" src="ionicons%405.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule="" src="ionicons%405.5.2/dist/ionicons/ionicons.js"></script>
+
+    <script>
+      $('.owl-carousel').owlCarousel({
+        loop: true,
+        margin: 10,
+        nav: true,
+        autoplay: true,
+        autoplayTimeout: 2000,
+        responsive: {
+          0: {
+            items: 1
+          },
+          600: {
+            items: 3
+          },
+          1000: {
+            items: 3
+          }
+        }
+      })
+
+    </script>
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    <script src="assets/js/security.min.js"></script>
+</body>
+
+</html>

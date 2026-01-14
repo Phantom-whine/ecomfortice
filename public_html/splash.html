@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Splash Screen</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        /* 1. KEYFRAME ANIMATIONS */
+        @keyframes float-blob {
+            0% { transform: translate(0px, 0px) scale(1); }
+            33% { transform: translate(30px, -50px) scale(1.1); }
+            66% { transform: translate(-20px, 20px) scale(0.9); }
+            100% { transform: translate(0px, 0px) scale(1); }
+        }
+
+        @keyframes reveal-up {
+            0% { transform: translateY(100%); opacity: 0; }
+            100% { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes scale-in {
+            0% { transform: scale(0.8) rotate(-10deg); opacity: 0; }
+            100% { transform: scale(1) rotate(0deg); opacity: 1; }
+        }
+
+        @keyframes progress-width {
+            0% { width: 0%; }
+            100% { width: 100%; }
+        }
+
+        /* 2. UTILITY CLASSES */
+        .animate-blob {
+            animation: float-blob 7s infinite;
+        }
+        
+        /* Delays for blobs to move out of sync */
+        .delay-2000 { animation-delay: 2s; }
+        
+        .animate-reveal-up {
+            animation: reveal-up 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .animate-scale-in {
+            animation: scale-in 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .animate-progress {
+            animation: progress-width 5s linear forwards;
+        }
+
+        /* 3. SPLASH EXIT STATE */
+        /* This class is added via JS to trigger the smooth exit */
+        .splash-exit {
+            opacity: 0;
+            filter: blur(15px); /* Cinematic blur out */
+            transform: scale(1.05); /* Slight zoom out */
+            pointer-events: none;
+        }
+        
+        /* Prevent scrolling while splash is active */
+        body.splash-active {
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body class="bg-[#0a0a0a] text-white splash-active">
+
+    <!-- SPLASH SCREEN OVERLAY -->
+    <div id="splash-screen" class="fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-[#050505] transition-all duration-1000 ease-in-out">
+        
+        <!-- BACKGROUND FX -->
+        <div class="absolute inset-0 overflow-hidden pointer-events-none">
+            <!-- Glowing Orbs (Lava Lamp Effect) -->
+            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-[#f97316]/20 rounded-full blur-[100px] animate-blob mix-blend-screen"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-red-600/20 rounded-full blur-[100px] animate-blob delay-2000 mix-blend-screen"></div>
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-purple-900/10 rounded-full blur-[120px] animate-pulse"></div>
+            
+            <!-- Glass Texture (Noise & Blur) -->
+            <div class="absolute inset-0 bg-black/10 backdrop-blur-3xl"></div>
+            <div class="absolute inset-0 opacity-[0.03] bg-[url('https://grainy-gradients.vercel.app/noise.svg')]"></div>
+        </div>
+
+        <!-- CENTER CONTENT -->
+        <div class="relative z-10 flex flex-col items-center gap-6">
+            
+            <!-- 1. Logo Icon (Scales in) -->
+            <div class="opacity-0 animate-scale-in" style="animation-delay: 0.2s;">
+                <div class="w-20 h-20 bg-gradient-to-br from-[#f97316] to-red-600 rounded-2xl flex items-center justify-center shadow-[0_0_40px_rgba(249,115,22,0.3)] border border-white/10">
+                    <span class="text-white font-bold text-5xl drop-shadow-md">e</span>
+                </div>
+            </div>
+
+            <!-- 2. Logo Text (Slides up from mask) -->
+            <div class="overflow-hidden">
+                <div class="flex items-baseline gap-1 opacity-0 animate-reveal-up" style="animation-delay: 0.5s;">
+                    <span class="text-4xl md:text-5xl font-bold tracking-tight text-white">
+                        ecomfortict
+                    </span>
+                    <span class="text-5xl md:text-6xl font-bold text-[#f97316] animate-pulse">.</span>
+                </div>
+            </div>
+
+            <!-- 3. Loading Label -->
+            <div class="mt-4 opacity-0 animate-reveal-up" style="animation-delay: 0.8s;">
+                <div class="flex items-center gap-2 px-3 py-1 rounded-full border border-white/10 bg-white/5 backdrop-blur-md">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#f97316] animate-pulse"></span>
+                    <span class="text-gray-400 text-[10px] uppercase tracking-[0.2em] font-medium">Initializing Ecosystem</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- PROGRESS BAR (Bottom) -->
+        <div class="absolute bottom-0 left-0 h-[3px] bg-gradient-to-r from-[#f97316] via-red-500 to-[#f97316] animate-progress shadow-[0_0_20px_rgba(249,115,22,0.5)]"></div>
+    </div>
+
+    <!-- MOCK WEBSITE CONTENT (Hidden behind splash) -->
+    <main class="relative z-10 min-h-screen flex items-center justify-center p-24">
+        <div class="text-center">
+            <h1 class="text-4xl font-bold">Website Loaded</h1>
+            <p class="mt-4 text-gray-400">The splash screen transition is complete.</p>
+        </div>
+    </main>
+
+    <!-- JS LOGIC -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const splash = document.getElementById('splash-screen');
+            const body = document.body;
+
+            // Total Splash Duration: 5000ms
+            
+            // 1. Start the exit animation at 4400ms (giving 600ms for smooth fade out)
+            setTimeout(() => {
+                splash.classList.add('splash-exit');
+                body.classList.remove('splash-active');
+            }, 4400);
+
+            // 2. Completely remove from DOM at 5400ms (after transition finishes)
+            setTimeout(() => {
+                splash.remove();
+            }, 5400);
+        });
+    </script>
+</body>
+</html>
